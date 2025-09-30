@@ -110,6 +110,10 @@
   font-family: "Poppins Bold";
   text-align: right;
   max-width: min-content;
+  position: relative;
+  z-index: 3;
+  align-self: flex-end;
+  margin-top: 1.5rem;
 }
 
 /* Description text styles */
@@ -121,6 +125,8 @@
 /* Author name styles */
 .banner .content h2 {
   font-size: 3em;
+  margin-top: 0.4em;
+  text-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
 /* Background model image styles */
