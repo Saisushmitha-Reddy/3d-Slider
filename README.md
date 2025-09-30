@@ -109,8 +109,5 @@ To customize the slider:
 3. Alter the size and positioning of items by adjusting the `width`, `height`, and `translateZ` values.
 4. Change the background and styling in `base.css` and `slider.css`.
 
-Feel free to experiment with different images, colors, and layouts to make the slider fit your project's needs!
-
----
 
 This project demonstrates the capabilities of modern CSS for creating complex, interactive UI elements without relying on JavaScript. It's a great starting point for learning about 3D transforms and animations in CSS.
